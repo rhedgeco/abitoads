@@ -13,9 +13,17 @@
       "id": "3582809467",
       "sha256": "6096321a29f62d995396ce6e199568bb45ee65758e49c71d4b3a491cbc38a883"
     },
+    "CozyFrog": {
+      "id": "3135168049",
+      "sha256": "c187570bee17a7161c353f62c2ecae740040b1964b2b133e389f3a8c3bd39223"
+    },
     "CozyWinter": {
       "id": "3390306162",
       "sha256": "698c1ed3f81f9fabd5967a9a6e697b6e26dda48b680d7b403d2e57577ec085a2"
+    },
+    "DancingFrog": {
+      "id": "3135162070",
+      "sha256": "5fd57547eddcb85e134248c0b5932795bdae3eb0d1de1d4a65d90c99928bc17e"
     },
     "DancingFrogs": {
       "id": "3317551372",
@@ -24,6 +32,14 @@
     "FarmingFrogs": {
       "id": "3352342968",
       "sha256": "e2df65690044daf32e190d1d96043c098b15e97d2d21cc01db5ccc7ad650ca72"
+    },
+    "FishingFrogs": {
+      "id": "3737237256",
+      "sha256": "94fb3064d7e79780fbf3a7fca056c3eccb96460ec7870dcf27bddee0d73154d6"
+    },
+    "FrogAndShroomOnLeaf": {
+      "id": "3135175465",
+      "sha256": "ee446d47c4f6fad10c97329f8276487ac535e963870a20ebef8522a79865535d"
     },
     "FrogMushAdventures": {
       "id": "3174013136",
@@ -72,6 +88,14 @@
     "MarshmallowMushling": {
       "id": "2985464274",
       "sha256": "d6a5f29d0adbbe1642f617db040060628558690f06f9135884f2e819f73524ac"
+    },
+    "MushlingDance": {
+      "id": "3803559783",
+      "sha256": "e8535b9f2e8c89d81ade3b2bb5ef689a5dc858874a8b2b73c7f7596c7705505f"
+    },
+    "RainyDay": {
+      "id": "3825386273",
+      "sha256": "b7272a2692f0e0a85c323c0b6a3ba23c9c0ac47d7963ea68cd61bdb41770cef4"
     },
     "RibbitingRiver": {
       "id": "3451858260",
